@@ -1,0 +1,14 @@
+server:
+  port: ${PORT:8080}
+
+email:
+  enabled: ${EMAIL_ENABLED:true}
+  from: ${EMAIL_FROM:danamailtest@gmail.com}
+  replyTo: ${EMAIL_REPLY_TO:danamailtest@gmail.com}
+
+sendgrid:
+  apiKey: ${SENDGRID_API_KEY:}
+
+spring:
+  application:
+    name: mail-send
